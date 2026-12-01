@@ -1,5 +1,0 @@
-
-User-agent: *
-Allow: /
-
-Sitemap: https://nasskkkaa.github.io/chill-site/sitemap.xml
