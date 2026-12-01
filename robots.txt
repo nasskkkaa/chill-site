@@ -1,5 +1,7 @@
-
 User-agent: *
 Allow: /
+Disallow: /css/
+Disallow: /js/
+Disallow: /images/
 
-Sitemap: https://nasskkkaa.github.io/chill-site/sitemap.xml
+Sitemap: https://nasskkkkaa.github.io/chill-site/sitemap.xml
